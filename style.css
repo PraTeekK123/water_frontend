@@ -1,0 +1,467 @@
+/* Reset some basic defaults */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #f0f6ff;
+  color: #333;
+  padding: 20px;
+}
+
+/* Header styling */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  margin-bottom: 30px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+}
+
+.logo img {
+  width: 40px;
+  height: 40px;
+  margin-right: 10px;
+}
+
+.logo h1 {
+  font-size: 20px;
+  color: #004aad;
+}
+
+.logo p {
+  font-size: 12px;
+  color: #007aff;
+}
+
+.location {
+  text-align: right;
+}
+
+.location span {
+  display: block;
+  font-size: 14px;
+}
+
+.location select {
+  padding: 4px 8px;
+  font-size: 14px;
+  margin-left: 5px;
+  border-radius: 4px;
+}
+
+
+.status {
+  background-color: #d4f8df;
+  color: green;
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  display: inline-block;
+  margin-top: 4px;
+}
+
+/* Main content */
+main {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.product-section {
+  flex: 3;
+  margin-right: 20px;
+}
+
+.product-section h2 {
+  font-size: 28px;
+  margin-bottom: 6px;
+}
+
+.product-section p {
+  color: #555;
+  margin-bottom: 20px;
+}
+
+.product-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.product-card {
+  background-color: #ffffff;
+  border-radius: 12px;
+  padding: 16px;
+  width: 240px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.08);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.product-card img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.product-card h3 {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.volume {
+  font-size: 14px;
+  color: #777;
+}
+
+.desc {
+  font-size: 13px;
+  color: #666;
+  margin: 4px 0 10px;
+}
+
+.price {
+  font-size: 18px;
+  color: #004aad;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.quantity-selector {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.quantity-selector button {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: none;
+  background-color: #e2e8f0;
+  font-size: 20px;
+  font-weight: bold;
+  color: #333;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+  cursor: pointer;
+  transition: background 0.2s;
+  box-shadow: none;
+  padding: 0;
+}
+
+.quantity-selector span {
+  min-width: 24px;
+  text-align: center;
+  font-size: 16px;
+}
+
+.add-btn {
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  padding: 8px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.add-btn:hover {
+  background-color: #1e40af;
+}
+
+/* Order Summary */
+
+.order-summary {
+  display: block !important;
+  visibility: visible !important;
+  opacity: 1 !important;
+}
+.order-summary {
+  position: sticky;
+  top: 100px;
+  background-color: #ffffff;
+  padding: 20px 25px;
+  width: 320px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  border-radius: 12px;
+  margin-left: 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  border: 1px solid #e2e2e2;
+  transition: all 0.3s ease;
+}
+
+.order-summary h3 {
+  font-size: 20px;
+  margin-bottom: 15px;
+  color: #333;
+  border-bottom: 2px solid #eee;
+  padding-bottom: 10px;
+}
+
+.cart-items {
+  margin-bottom: 15px;
+}
+
+.cart-items p {
+  font-size: 14px;
+  color: #666;
+  margin: 5px 0;
+}
+
+.cart-total {
+  font-size: 16px;
+  font-weight: bold;
+  margin: 10px 0 20px 0;
+  color: #222;
+  text-align: right;
+}
+
+.delivery-banner {
+  text-align: center;
+  font-size: 1.5rem;
+  font-weight: bold;
+  font-family: 'Segoe UI', 'Poppins', 'Roboto', Arial, sans-serif;
+  color: #2076d4;
+  background: linear-gradient(90deg, #e0f1fd 0% , #f0f8ff 100%);
+  border-radius: 18px;
+  margin: 28px auto 24px auto;
+  padding: 14px 25px;
+  max-width: 550px;
+  box-shadow: 0 2px 24px rgba(46, 134, 222, 0.12);
+  letter-spacing: 0.3px;
+}
+
+.checkout-form button, 
+#place-order-btn {
+  width: 100%;
+  padding: 14px 0;
+  font-size: 1.15rem;
+  font-weight: 700;
+  background: linear-gradient(90deg, #2b93fa 0%, #3a7cff 100%);
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  box-shadow: 0 4px 18px rgba(43, 147, 250, 0.4);
+  letter-spacing: 0.7px;
+  transition: background 0.3s ease, transform 0.15s ease, box-shadow 0.3s ease;
+}
+
+.checkout-form button:hover,
+#place-order-btn:hover,
+.checkout-form button:focus,
+#place-order-btn:focus {
+  background: linear-gradient(90deg, #1c72db 0%, #2287f2 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 28px rgba(43, 147, 250, 0.6);
+  outline: none;
+}
+
+
+
+.product-row {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 30px;
+  gap: 20px;
+}
+
+.product-card {
+  width: 240px;
+  padding: 16px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  text-align: center;
+  background-color: #fff;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.product-card img {
+  max-width: 100%;
+  height: 150px;
+  object-fit: contain;
+}
+
+.center-wrapper {
+  display: flex;
+  justify-content: center;
+}
+
+
+.product-container {
+  max-width: 1000px;
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+
+/* Footer */
+footer {
+  text-align: center;
+  margin-top: 40px;
+  font-size: 13px;
+  color: #888;
+}
+.checkout-form {
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 30px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.checkout-form h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.checkout-form label {
+  display: block;
+  margin: 10px 0 5px;
+  font-weight: 600;
+}
+
+.checkout-form input,
+.checkout-form textarea {
+  width: 100%;
+  padding: 10px;
+  font-size: 14px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.checkout-form button {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.checkout-form button:hover {
+  background-color: #0056b3;
+}
+
+.water-quote {
+  margin-top: 20px;
+  margin-bottom: 32px;
+  font-size: 2rem;
+  font-weight: bold;
+  color: #2386ec;
+  text-align: center;
+  letter-spacing: 0.5px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.checkout-form-card {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 2px 16px rgba(0,0,0,0.10);
+  max-width: 420px;
+  margin: 0 auto 50px auto;
+  padding: 42px 36px 32px 36px;
+}
+
+
+body {
+body {
+  background-image: url('/Users/prateeksinha/my_water_delivery_site/images/waterbg.png');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-color: #3a85f7; /* fallback blue */
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+}
+
+/* For mobile phones */
+@media (max-width: 600px) {
+  body {
+    padding: 10px;
+  }
+
+  header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .product-container {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .product-card {
+    width: 100%; /* Full width cards */
+  }
+
+  main {
+    flex-direction: column;
+  }
+
+  .order-summary {
+    width: 100%;
+    margin: 20px 0 0 0;
+    position: static; /* Remove sticky on mobile */
+  }
+
+  .checkout-form-card {
+    width: 95%;
+    padding: 25px 20px;
+  }
+
+  /* Buttons full width */
+  button, .add-btn {
+    width: 100%;
+  }
+}
+
+
+.checkout-form label {
+  font-size: 1rem;
+}
+
+.checkout-form input,
+.checkout-form textarea,
+button {
+  font-size: 1.1rem;
+  padding: 12px;
+}
+
+
+
+

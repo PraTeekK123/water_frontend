@@ -1,0 +1,57 @@
+<!-- checkout.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Checkout - Doorstep4u</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <main class="checkout-form">
+    <h2>Enter Your Details</h2>
+    <div class="water-quote">
+  <strong>"Every drop counts—save water, secure the future."</strong>
+</div>
+
+    <form id="checkout-form">
+      <label for="name">Full Name</label>
+      <input type="text" id="name" name="name" required />
+
+      <label for="location">Select Delivery Location</label>
+      <select id="location" name="location" required>
+        <option value="">-- Select Location --</option>
+        <option value="Gaur City Mall">Gaur City Mall</option>
+        <option value="Golf Homes Society">Golf Homes Society</option>
+        <option value="Galaxy Blue Sapphire Plaza">Galaxy Blue Sapphire Plaza</option>
+      </select>
+
+      <label for="address">Complete Address</label>
+      <textarea id="address" name="address" rows="3" required></textarea>
+
+      <label for="email">Email Address</label>
+      <input type="email" id="email" name="email" required />
+
+      <label for="phone">Phone Number</label>
+      <input type="tel" id="phone" name="phone" required />
+      
+      <label for="payment-type">Payment Type</label>
+        <select id="payment-type" name="paymentType" required>
+        <option value="">Select Payment Method</option>
+        <option value="UPI">UPI</option>
+        <option value="Wallet">Wallet</option>
+        <option value="COD">Cash on Delivery</option> 
+        </select>
+        <div style="margin-top: 18px;"></div>       
+      <button type="submit">Submit Order</button>
+      <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    </form>
+  </main>
+
+  <!-- Link the JS that handles submission -->
+  <script src="checkout.js"></script>
+  <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Doorstep4u - Pure Water Delivery</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <img src="images/logo.png" alt="" />
+      <div>
+        <h1>Doorstep4u</h1>
+        <p>Pure Water Delivery</p>
+      </div>
+    </div>
+<div class="location">
+  <label for="location-select">📍 Location:</label>
+  <select id="location-select">
+    <option value="Gaur City Mall">Gaur City Mall</option>
+    <option value="Golf Homes Society">Golf Homes Society</option>
+    <option value="Galaxy Blue Sapphire Plaza">Galaxy Blue Sapphire Plaza</option>
+  </select>
+  <span class="status">Serviceable</span>
+</div>
+
+  </header>
+  <div class="delivery-banner">
+  Delivery within 20-30 mins to quench your thirst
+</div>
+
+  <main>
+    <section class="product-section">
+      <h2>Select Water Cans</h2>
+      <p>Choose your preferred brand and quantity</p>
+
+<div class="center-wrapper">
+<div class="product-container">
+
+  <!-- 🚰 Category A - 20L Water -->
+  <div class="product-row">
+    <!-- RO Water -->
+    <div class="product-card">
+      <img src="images/R0water20ltr.jpg" alt="RO Water">
+      <h3>RO Water</h3>
+      <p class="volume">20L</p>
+      <p class="desc">Clean and safe RO drinking water</p>
+      <p class="price">₹40</p>
+      <div class="quantity-selector">
+        <button>-</button>
+        <span>1</span>
+        <button>+</button>
+      </div>
+      <button class="add-btn">Add to Cart</button>
+    </div>
+
+    <!-- Bisleri -->
+    <div class="product-card">
+      <img src="images/20-litre-bisleri-water-can.jpg" alt="Bisleri">
+      <h3>Bisleri</h3>
+      <p class="volume">20L</p>
+      <p class="desc">Premium branded water</p>
+      <p class="price">₹110</p>
+      <div class="quantity-selector">
+        <button>-</button>
+        <span>1</span>
+        <button>+</button>
+      </div>
+      <button class="add-btn">Add to Cart</button>
+    </div>
+  </div>
+
+  <!-- 🧴 Category B - Packaged Drinking Water -->
+  <div class="product-row">
+    <!-- 200ml -->
+    <div class="product-card">
+      <img src="images/brandbisleri.png" alt="200ml Bottle">
+      <h3>Packaged Water</h3>
+      <p class="volume">200ml</p>
+      <p class="desc">Convenient for events and travel</p>
+      <p class="price">₹240</p>
+      <div class="quantity-selector">
+        <button>-</button>
+        <span>1</span>
+        <button>+</button>
+      </div>
+      <button class="add-btn">Add to Cart</button>
+    </div>
+
+    <!-- 250ml -->
+    <div class="product-card">
+      <img src="images/brandbisleri.png" alt="250ml Bottle">
+      <h3>Packaged Water</h3>
+      <p class="volume">250ml</p>
+      <p class="desc">Ideal for daily hydration</p>
+      <p class="price">₹144</p>
+      <div class="quantity-selector">
+        <button>-</button>
+        <span>1</span>
+        <button>+</button>
+      </div>
+      <button class="add-btn">Add to Cart</button>
+    </div>
+    </div>
+  </div>
+  </div>
+</section>
+
+<aside class="order-summary">
+  <h3>🛒 Order Summary</h3>
+  <ul id="cart-items"></ul>
+  <p id="cart-total">Total: ₹0</p>
+  <button id="place-order-btn" type="submit">Submit Order</button>
+</aside>
+
+
+
+</main>
+
+  <footer>
+    <p>© 2025 Doorstep4u. All rights reserved.</p>
+  </footer>
+    <script src="script.js"></script>
+</body>
+</html>
